@@ -1,0 +1,27 @@
+{
+  "name": "SU Salon",
+  "short_name": "SU Salon",
+  "description": "منصة حجز خبراء الحلاقة والتجميل الموثقين",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/Susalon-update-/",
+  "scope": "/Susalon-update-/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#14141b",
+  "theme_color": "#14141b",
+  "icons": [
+    {
+      "src": "/Susalon-update-/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/Susalon-update-/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
